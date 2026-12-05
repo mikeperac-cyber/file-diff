@@ -1,0 +1,5 @@
+{
+  "name": "FileDiff",
+  "description": "Take a snapshot of a folder — the next one tells you exactly what changed, with line-by-line Myers diffs, move detection, commander operations, and exports.",
+  "requestFramePermissions": []
+}

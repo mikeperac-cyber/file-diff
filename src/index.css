@@ -1,0 +1,99 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --app-bg: #F1F3F7;
+  --app-panel: #FFFFFF;
+  --app-panel-alt: #EDF0F5;
+  --app-sunken: #E6EAF1;
+  --app-border: #D8DEE8;
+  --app-border-strong: #B7C1D2;
+  --app-fg: #17202F;
+  --app-muted: #5B667A;
+  --app-faint: #8B95A9;
+  --app-accent: #2563EB;
+  --app-accent-hover: #1D4ED8;
+  --app-accent-pressed: #1E40AF;
+  --app-danger: #DC2626;
+  --app-hover: #E7ECF3;
+  --app-selected: #DBEAFE;
+
+  --kind-added-bg: #DDF5E5;
+  --kind-added-fg: #0E7A3D;
+  --kind-removed-bg: #FBE1E5;
+  --kind-removed-fg: #B4232B;
+  --kind-modified-bg: #FFF0C2;
+  --kind-modified-fg: #8A6100;
+  --kind-moved-bg: #D9E9FF;
+  --kind-moved-fg: #1D4ED8;
+
+  --diff-added-bg: #E3F5E9;
+  --diff-added-fg: #14532D;
+  --diff-removed-bg: #FCECEF;
+  --diff-removed-fg: #991B1B;
+  --diff-ctx-bg: #FFFFFF;
+  --diff-ctx-fg: #334155;
+  --diff-hunk-fg: #64748B;
+  --diff-emphasis: #FDE68A;
+  --diff-gutter-fg: #94A3B8;
+}
+
+.dark {
+  --app-bg: #0F1116;
+  --app-panel: #161A22;
+  --app-panel-alt: #1B2029;
+  --app-sunken: #0B0D12;
+  --app-border: #232936;
+  --app-border-strong: #333C4D;
+  --app-fg: #E6E9EF;
+  --app-muted: #98A2B3;
+  --app-faint: #6B7488;
+  --app-accent: #3B82F6;
+  --app-accent-hover: #5A97FF;
+  --app-accent-pressed: #2C6AD4;
+  --app-danger: #F87171;
+  --app-hover: #232A36;
+  --app-selected: #1D283C;
+
+  --kind-added-bg: #12291C;
+  --kind-added-fg: #7EE2A8;
+  --kind-removed-bg: #2C1418;
+  --kind-removed-fg: #FF9AA6;
+  --kind-modified-bg: #2A2410;
+  --kind-modified-fg: #FFD479;
+  --kind-moved-bg: #12203A;
+  --kind-moved-fg: #8FC7FF;
+
+  --diff-added-bg: #12291C;
+  --diff-added-fg: #9BEFBE;
+  --diff-removed-bg: #2C1418;
+  --diff-removed-fg: #FFAEB8;
+  --diff-ctx-bg: #141821;
+  --diff-ctx-fg: #C3CAD6;
+  --diff-hunk-fg: #7C8BA1;
+  --diff-emphasis: rgba(255, 255, 255, 0.27);
+  --diff-gutter-fg: #5C6675;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--app-bg);
+  color: var(--app-fg);
+  font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+}
+
+.font-mono-code {
+  font-family: "IBM Plex Mono", "Cascadia Mono", Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle dark/light scrollbars matching native WPF feel */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--app-border-strong) transparent;
+}
